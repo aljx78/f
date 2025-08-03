@@ -1,0 +1,18 @@
+
+---
+
+## 🐍 4. `bot.py` (Kodları zaten yukarıda verdim)
+
+Eğer istersen içine GitHub loglaması, dosyaya kayıt, captcha uyarısı gibi parçalar da ekleriz.
+
+---
+
+## 📤 GitHub’a Yüklemek İçin Komutlar
+
+```bash
+git init
+git add .
+git commit -m "İlk bot kodları eklendi"
+git branch -M main
+git remote add origin https://github.com/KULLANICI_ADIN/webform-bot.git
+git push -u origin main
